@@ -1,0 +1,2 @@
+*.log *.tmp *.class node_modules/
+.vscode/
